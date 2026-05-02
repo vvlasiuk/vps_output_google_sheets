@@ -1,0 +1,6 @@
+__pycache__/
+.env
+*.pyc
+error.log
+venv/
+credentials.json

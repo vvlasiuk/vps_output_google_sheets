@@ -1,0 +1,4 @@
+aio-pika
+gspread
+google-api-python-client
+python-dotenv
