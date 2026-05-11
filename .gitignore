@@ -4,3 +4,4 @@ __pycache__/
 error.log
 venv/
 credentials.json
+run.bat

@@ -1,1 +1,1 @@
-"%~dp0venv\Scripts\Python.exe" "%~dp0src\main.py"
+"%~dp0.venv\Scripts\Python.exe" "%~dp0src\main.py"
